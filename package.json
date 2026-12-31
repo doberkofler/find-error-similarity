@@ -15,7 +15,8 @@
 		"test:coverage": "vitest run --coverage",
 		"verify": "pnpm run typecheck && pnpm run lint && pnpm run knip && pnpm run format:check && pnpm run test:coverage",
 		"train": "node src/train.ts",
-		"predict": "node src/predict.ts"
+		"predict": "node src/predict.ts",
+		"release": "release-it"
 	},
 	"dependencies": {
 		"@tensorflow/tfjs-layers": "4.22.0",
@@ -24,6 +25,7 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
+		"@release-it/conventional-changelog": "12.0.2",
 		"@types/node": "26.6.12",
 		"@vitest/coverage-v8": "5.1.2",
 		"eslint-plugin-regexp": "3.3.3",
@@ -31,6 +33,7 @@
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
 		"oxlint-tsgolint": "7.1.2000",
+		"release-it": "21.3.0",
 		"typescript": "7.1.2",
 		"vitest": "5.1.2"
 	},
