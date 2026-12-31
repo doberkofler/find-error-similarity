@@ -1,0 +1,7 @@
+packages: []
+
+# The TensorFlow native addon must download/build its N-API binding.
+allowBuilds:
+  '@tensorflow/tfjs-node': true
+  # core-js postinstall only prints a funding notice; no build output is needed.
+  core-js: false
